@@ -7,7 +7,7 @@
   "summary": {
     "name": "Студия автопортрета Этника",
     "rating": 5,
-    "ratingsCount": 262,
+    "ratingsCount": 263,
     "reviewsCount": 238
   },
   "profile": {
@@ -27,7 +27,7 @@
     "coverPhoto": "https://avatars.mds.yandex.net/get-altay/17783115/2a0000019b608d4a3ab885db124874909009/L",
     "logo": "https://avatars.mds.yandex.net/get-altay/19662431/2a0000019caeb9b57ce85fc2a09220a9d17b/M"
   },
-  "fetchedAt": "2026-11-30T00:08:53.791033+00:00",
+  "fetchedAt": "2026-12-04T20:46:53.351888+00:00",
   "reviews": [
     {
       "id": "e798uX5NfMbqvuPnz67iuEGxT_qYLAcm",
@@ -1026,7 +1026,7 @@
     },
     {
       "id": "sNLn2oqBg8EsVE9RzYdQDdA5JSlouIY",
-      "author": "Юлия Куренкова",
+      "author": "Юлия Воробьева",
       "authorPublicId": "4b4mgdzfm8184c3f7qh7wjj6vg",
       "authorLevel": "Знаток города 5 уровня",
       "avatar": "https://avatars.mds.yandex.net/get-yapic/18800700/T0ZHUdWI3MqQVEs7ZtScGywHGk-1/islands-68",
@@ -1344,6 +1344,25 @@
       }
     },
     {
+      "id": "YYCeu33XTuKtxGzp0fB7XwP1fp4owq",
+      "author": "Oxana P.",
+      "authorPublicId": "9tru3cbtgy57zydhceqgxqvbac",
+      "authorLevel": "Знаток города 3 уровня",
+      "avatar": "https://avatars.mds.yandex.net/get-yapic/37154/0t-2/islands-68",
+      "rating": 5,
+      "text": "Ходили на фотосессию всей семьей. Нам очень понравилось. Администратор понятно и вежливо объяснила все правила студии, и всегда готова была помочь. Ощущали себя комфортно, никто не отвлекал. Есть небольшой реквизит для фото (бесплатно). \nМы остались довольны.",
+      "date": "2026-11-21T10:18:23.273Z",
+      "createdDate": "",
+      "edited": false,
+      "source": "yandex",
+      "url": "https://yandex.ru/maps/org/studiya_avtoportreta_etnika/136853819595/reviews/?reviews%5BpublicId%5D=9tru3cbtgy57zydhceqgxqvbac&utm_source=review",
+      "likes": 0,
+      "dislikes": 0,
+      "photos": [],
+      "videos": [],
+      "businessResponse": null
+    },
+    {
       "id": "F9jkyyoc5ZBp0aWwjTLqyC8lyaTzS0T",
       "author": "Анна Стегостенко",
       "authorPublicId": "tuhza5bmc4fxj6jye1821e3yjm",
@@ -1468,6 +1487,25 @@
       }
     },
     {
+      "id": "mz7RRumIxRPrs8T5D8UXSMmSgY_4sN2Nq",
+      "author": "Анастасия Николаева",
+      "authorPublicId": "6tf7a4ux59tkzy9mhnvwwub6um",
+      "authorLevel": "Знаток города 12 уровня",
+      "avatar": "https://avatars.mds.yandex.net/get-yapic/65952/0d-6/islands-68",
+      "rating": 5,
+      "text": "Очень приятная студия, уже не первый визит в таком формате, есть с чем сравнить! Фоны разные, экран для фото большой, видно отснятое издалека, много интересного реквизита.",
+      "date": "2026-11-25T12:26:30.446Z",
+      "createdDate": "",
+      "edited": false,
+      "source": "yandex",
+      "url": "https://yandex.ru/maps/org/studiya_avtoportreta_etnika/136853819595/reviews/?reviews%5BpublicId%5D=6tf7a4ux59tkzy9mhnvwwub6um&utm_source=review",
+      "likes": 0,
+      "dislikes": 0,
+      "photos": [],
+      "videos": [],
+      "businessResponse": null
+    },
+    {
       "id": "FbWxZk8qLQ3Os78wGzBnSDbXhNZzDYY",
       "author": "Василиса Т.",
       "authorPublicId": "zdy43zxfmkfng2fg4yq91hpxbg",
@@ -1534,25 +1572,6 @@
         "text": "Анна, благодарим вас за такой тёплый отзыв! ❤️\n\nНам очень приятно, что вы отметили удобное расположение, дружелюбный персонал и прекрасный свет — это действительно то, на чём мы делаем акцент. И особенно радует, что вам пригодились наши идеи и примеры для вдохновения 😊\n\nМы всегда стараемся, чтобы у гостей было достаточно реквизита и пространства для творчества. Будем рады видеть вас снова — возможно, в следующий раз попробуете что-то новое! 📸✨\n\nС творческим теплом,\nкоманда студии автопортрета Этника",
         "date": "2026-09-01T09:17:04.514Z"
       }
-    },
-    {
-      "id": "YYCeu33XTuKtxGzp0fB7XwP1fp4owq",
-      "author": "Oxana P.",
-      "authorPublicId": "9tru3cbtgy57zydhceqgxqvbac",
-      "authorLevel": "Знаток города 3 уровня",
-      "avatar": "https://avatars.mds.yandex.net/get-yapic/37154/0t-2/islands-68",
-      "rating": 5,
-      "text": "Ходили на фотосессию всей семьей. Нам очень понравилось. Администратор понятно и вежливо объяснила все правила студии, и всегда готова была помочь. Ощущали себя комфортно, никто не отвлекал. Есть небольшой реквизит для фото (бесплатно). \nМы остались довольны.",
-      "date": "2026-11-21T10:18:23.273Z",
-      "createdDate": "",
-      "edited": false,
-      "source": "yandex",
-      "url": "https://yandex.ru/maps/org/studiya_avtoportreta_etnika/136853819595/reviews/?reviews%5BpublicId%5D=9tru3cbtgy57zydhceqgxqvbac&utm_source=review",
-      "likes": 0,
-      "dislikes": 0,
-      "photos": [],
-      "videos": [],
-      "businessResponse": null
     },
     {
       "id": "PgK06VcPNOO7tmOheXIrGRKs4Y7JYj_",
@@ -1739,6 +1758,25 @@
       }
     },
     {
+      "id": "wQu2qUtkFvWmmmm4xG2BYruTQvH5of",
+      "author": "Светлана Бабушкина школа  с. Цингалы",
+      "authorPublicId": "xgykxyjcad7qgcw11ept656pcg",
+      "authorLevel": "Знаток города 3 уровня",
+      "avatar": "",
+      "rating": 5,
+      "text": "\nВпечатления  от фотосессии  остались исключительно  позитивные🔥\nУсловия, реквизит, атмосфера✨💥 располагающие и благоприятные🌸\nФотографии мне тоже очень понравились,  рада была запечатлеть свой праздник  с вами❤️!",
+      "date": "2026-11-25T11:37:04.144Z",
+      "createdDate": "",
+      "edited": false,
+      "source": "yandex",
+      "url": "https://yandex.ru/maps/org/studiya_avtoportreta_etnika/136853819595/reviews/?reviews%5BpublicId%5D=xgykxyjcad7qgcw11ept656pcg&utm_source=review",
+      "likes": 0,
+      "dislikes": 0,
+      "photos": [],
+      "videos": [],
+      "businessResponse": null
+    },
+    {
       "id": "qgL9qXRVz0OpnBNEQExf-ATkWTHV_q",
       "author": "Майб",
       "authorPublicId": "daniilmaibe",
@@ -1910,6 +1948,44 @@
       }
     },
     {
+      "id": "qklbgNi0V2n2LVZA7h7kNkHQZ3b6xS",
+      "author": "Сухарева М.",
+      "authorPublicId": "g1pe7r54pm3tnz1qjy6hv5dvzc",
+      "authorLevel": "Знаток города 4 уровня",
+      "avatar": "https://avatars.mds.yandex.net/get-yapic/43978/0y-9/islands-68",
+      "rating": 5,
+      "text": "Отличная удобная студия автопортрета! Время прошло незаметно, все детали учтены, есть реквизит, хороший свет и камера, есть несколько фонов. Спасибо! ",
+      "date": "2026-11-28T16:20:31.075Z",
+      "createdDate": "",
+      "edited": false,
+      "source": "yandex",
+      "url": "https://yandex.ru/maps/org/studiya_avtoportreta_etnika/136853819595/reviews/?reviews%5BpublicId%5D=g1pe7r54pm3tnz1qjy6hv5dvzc&utm_source=review",
+      "likes": 0,
+      "dislikes": 0,
+      "photos": [],
+      "videos": [],
+      "businessResponse": null
+    },
+    {
+      "id": "SZsOVsyoV1RkO3VVITIr6fGqZJPgZW",
+      "author": "Александр Круглов",
+      "authorPublicId": "76x2gfdhjbbrdn8zj53yav7fpg",
+      "authorLevel": "Знаток города 4 уровня",
+      "avatar": "https://avatars.mds.yandex.net/get-yapic/25358/v57uJUpIoUUidir2hkeE3hDQzQ0-1/islands-68",
+      "rating": 5,
+      "text": "Очень хорошее место для свидания! Администратор очень приятная, все объяснила и всегда помогала🙏\nТочно вернемся ещё! Удобное расположение и красивая студия🌸",
+      "date": "2026-11-05T15:51:53.986Z",
+      "createdDate": "",
+      "edited": false,
+      "source": "yandex",
+      "url": "https://yandex.ru/maps/org/studiya_avtoportreta_etnika/136853819595/reviews/?reviews%5BpublicId%5D=76x2gfdhjbbrdn8zj53yav7fpg&utm_source=review",
+      "likes": 0,
+      "dislikes": 0,
+      "photos": [],
+      "videos": [],
+      "businessResponse": null
+    },
+    {
       "id": "terXmByaK7Ix8Vrrf403Gdl4xsrGk3k-",
       "author": "Никита К.",
       "authorPublicId": "bec33dbh8kg0p1q1d8em7r9y50",
@@ -2023,25 +2099,6 @@
         "text": "Marie, спасибо за отзыв! 💫 \n\nЗдорово, что первый опыт в формате фотостудии без фотографа оставил у вас только положительные впечатления. Мы стараемся, чтобы в ETNIKA было всё для удобства и комфорта: колонка с музыкой, уютная атмосфера и полная приватность 📸\n\nОчень приятно, что вы отметили работу администратора — наша команда всегда готова помочь и ответить на любые вопросы 🙌\nБудем рады видеть вас снова, уверены, новые съёмки подарят ещё больше эмоций и ярких кадров ✨",
         "date": "2025-09-30T11:32:06.626Z"
       }
-    },
-    {
-      "id": "SZsOVsyoV1RkO3VVITIr6fGqZJPgZW",
-      "author": "Александр Круглов",
-      "authorPublicId": "76x2gfdhjbbrdn8zj53yav7fpg",
-      "authorLevel": "Знаток города 4 уровня",
-      "avatar": "https://avatars.mds.yandex.net/get-yapic/25358/v57uJUpIoUUidir2hkeE3hDQzQ0-1/islands-68",
-      "rating": 5,
-      "text": "Очень хорошее место для свидания! Администратор очень приятная, все объяснила и всегда помогала🙏\nТочно вернемся ещё! Удобное расположение и красивая студия🌸",
-      "date": "2026-11-05T15:51:53.986Z",
-      "createdDate": "",
-      "edited": false,
-      "source": "yandex",
-      "url": "https://yandex.ru/maps/org/studiya_avtoportreta_etnika/136853819595/reviews/?reviews%5BpublicId%5D=76x2gfdhjbbrdn8zj53yav7fpg&utm_source=review",
-      "likes": 0,
-      "dislikes": 0,
-      "photos": [],
-      "videos": [],
-      "businessResponse": null
     },
     {
       "id": "knRSi_qwzYoF-3o5lPW3mh6Tclh8wJt",
@@ -2347,9 +2404,9 @@
     },
     {
       "id": "IK3fwUP30a0sDloAx_q5XRsiYryKYJS",
-      "author": "Лика",
+      "author": "Нюша",
       "authorPublicId": "wyc321m1qu3epy2yvggmuqgx10",
-      "authorLevel": "Знаток города 15 уровня",
+      "authorLevel": "Знаток города 16 уровня",
       "avatar": "https://avatars.mds.yandex.net/get-yapic/45566/auYvi9cHAteyKsywrD6jfsli8Vc-1/islands-68",
       "rating": 5,
       "text": "Очень понравилось что можно фотографироваться самому и не стесняться)) вежливый персонал, играет музыка, есть все необходимое!) приятные цены",
@@ -2420,25 +2477,6 @@
         "text": "Уважаемый Егор, благодарим за ваш отзыв и за то, что поделились впечатлениями от совместной фотосессии с девушкой! ❤️\n\n Мы очень рады, что в целом вы остались довольны процессом, оперативной отправкой фотографий и атмосферой в студии.\n\nВаше замечание насчёт стула принято с большой благодарностью. Мы постоянно обновляем реквизит и интерьер, и ваше наблюдение поможет нам сделать пространство ещё комфортнее. Уже рассматриваем варианты более устойчивых моделей — приходите в гости через пару месяцев, будет повод оценить изменения 😊\n\nЖдём вас снова, возможно, на тематическую съёмку или в новом составе!\n\nС творческим настроением,\nкоманда Etnika Studio",
         "date": "2025-12-09T11:39:12.687Z"
       }
-    },
-    {
-      "id": "mz7RRumIxRPrs8T5D8UXSMmSgY_4sN2Nq",
-      "author": "Анастасия Николаева",
-      "authorPublicId": "6tf7a4ux59tkzy9mhnvwwub6um",
-      "authorLevel": "Знаток города 12 уровня",
-      "avatar": "https://avatars.mds.yandex.net/get-yapic/65952/0d-6/islands-68",
-      "rating": 5,
-      "text": "Очень приятная студия, уже не первый визит в таком формате, есть с чем сравнить! Фоны разные, экран для фото большой, видно отснятое издалека, много интересного реквизита.",
-      "date": "2026-11-25T12:26:30.446Z",
-      "createdDate": "",
-      "edited": false,
-      "source": "yandex",
-      "url": "https://yandex.ru/maps/org/studiya_avtoportreta_etnika/136853819595/reviews/?reviews%5BpublicId%5D=6tf7a4ux59tkzy9mhnvwwub6um&utm_source=review",
-      "likes": 0,
-      "dislikes": 0,
-      "photos": [],
-      "videos": [],
-      "businessResponse": null
     },
     {
       "id": "Ed_FyxrKqNRPzz5XXn_ecWrctfU5rjHl",
@@ -2737,6 +2775,33 @@
       }
     },
     {
+      "id": "lw4VkCjbTX1K9mvwetSMKayAcAb8n3Kk",
+      "author": "Лидия Хамматова",
+      "authorPublicId": "nqxmxe6vjff2x4r2m3x9przq9w",
+      "authorLevel": "Знаток города 4 уровня",
+      "avatar": "https://avatars.mds.yandex.net/get-yapic/43978/0y-9/islands-68",
+      "rating": 5,
+      "text": "Посетили сегодня прекрасную,светлую студию «этника» комфортные условия,приятная музыка и вежливый персонал,придем ещё не раз,спасибо🥰\n",
+      "date": "2026-09-09T15:42:18.223Z",
+      "createdDate": "",
+      "edited": false,
+      "source": "yandex",
+      "url": "https://yandex.ru/maps/org/studiya_avtoportreta_etnika/136853819595/reviews/?reviews%5BpublicId%5D=nqxmxe6vjff2x4r2m3x9przq9w&utm_source=review",
+      "likes": 0,
+      "dislikes": 0,
+      "photos": [
+        {
+          "type": "photo",
+          "url": "https://avatars.mds.yandex.net/get-altay/21221720/2a000001a086d5d2ca5630643b65433dd4f0/M"
+        }
+      ],
+      "videos": [],
+      "businessResponse": {
+        "text": "Спасибо, мы стараемся =)",
+        "date": "2026-09-10T14:54:38.426Z"
+      }
+    },
+    {
       "id": "QItPpmp2TBqUq3Ja06xcPOmQfdOuUSKpq",
       "author": "Евгения Р.",
       "authorPublicId": "91fb9h643ftfe9wm7y4p78yqbw",
@@ -2763,7 +2828,7 @@
       "author": "катя папанова",
       "authorPublicId": "u01rcgxk0tqx8xxabqbu1hykt4",
       "authorLevel": "Знаток города 7 уровня",
-      "avatar": "https://avatars.mds.yandex.net/get-yapic/59871/nOzBMsXna0Fpa8D3mlYMuUU1to-1/islands-68",
+      "avatar": "https://avatars.mds.yandex.net/get-yapic/21121462/VJwd9IldgycQifzCZ6WOlt4CYEM-1/islands-68",
       "rating": 5,
       "text": "Отличное место, фото просто супер! Удобно добираться, встретила очень милая девушка, 10/10",
       "date": "2025-11-15T07:34:37.157Z",
@@ -2896,33 +2961,6 @@
       "businessResponse": {
         "text": "Нвер, благодарим вас за такой тёплый и подробный отзыв! ❤️\n\nНам очень приятно, что вы оценили нашу студию и отметили разнообразие атрибутов — пуфики, маски, наряды. Мы стараемся, чтобы у гостей было всё для творчества и комфорта. И особенно ценно, что вы почувствовали баланс: никто не мешает, но всегда готов помочь. Это именно та атмосфера, которую мы создаём.\n\nПередадим ваши слова нашей администратору — она будет рада, что смогла всё грамотно объяснить и настроить на нужный лад 😊\n\nЖдём вас снова в студии автопортрета Этника за новыми красивыми кадрами и отличным настроением! 📸✨\n\nС творческим теплом,\nкоманда студии автопортрета Этника",
         "date": "2026-10-05T12:02:44.414Z"
-      }
-    },
-    {
-      "id": "lw4VkCjbTX1K9mvwetSMKayAcAb8n3Kk",
-      "author": "Лидия Хамматова",
-      "authorPublicId": "nqxmxe6vjff2x4r2m3x9przq9w",
-      "authorLevel": "Знаток города 4 уровня",
-      "avatar": "https://avatars.mds.yandex.net/get-yapic/43978/0y-9/islands-68",
-      "rating": 5,
-      "text": "Посетили сегодня прекрасную,светлую студию «этника» комфортные условия,приятная музыка и вежливый персонал,придем ещё не раз,спасибо🥰\n",
-      "date": "2026-09-09T15:42:18.223Z",
-      "createdDate": "",
-      "edited": false,
-      "source": "yandex",
-      "url": "https://yandex.ru/maps/org/studiya_avtoportreta_etnika/136853819595/reviews/?reviews%5BpublicId%5D=nqxmxe6vjff2x4r2m3x9przq9w&utm_source=review",
-      "likes": 0,
-      "dislikes": 0,
-      "photos": [
-        {
-          "type": "photo",
-          "url": "https://avatars.mds.yandex.net/get-altay/21221720/2a000001a086d5d2ca5630643b65433dd4f0/M"
-        }
-      ],
-      "videos": [],
-      "businessResponse": {
-        "text": "Спасибо, мы стараемся =)",
-        "date": "2026-09-10T14:54:38.426Z"
       }
     },
     {
@@ -3283,49 +3321,6 @@
       }
     },
     {
-      "id": "RpThScLB5MlQ6yniUSgoxDv-pHpyWw",
-      "author": "Ульяна Александровна",
-      "authorPublicId": "y8d3h3m0ympdhx36dknjvf16c0",
-      "authorLevel": "Знаток города 5 уровня",
-      "avatar": "https://avatars.mds.yandex.net/get-yapic/20289515/pPQ9wc2A1ZAIhTLdcLAE5LJ0a2A-1/islands-68",
-      "rating": 5,
-      "text": "Отличная студия! Провели с молодым человеком прекрасно время, наедине, без посторонних людей, фотографа и тд \nНаш внутренний мир остался между нами и это огромный плюс таких студий) \nКогда можно никого не стесняться и болтать о чем угодно 🥹❤️ спасибо!)",
-      "date": "2025-04-17T13:26:03.769Z",
-      "createdDate": "",
-      "edited": false,
-      "source": "yandex",
-      "url": "https://yandex.ru/maps/org/studiya_avtoportreta_etnika/136853819595/reviews/?reviews%5BpublicId%5D=y8d3h3m0ympdhx36dknjvf16c0&utm_source=review",
-      "likes": 1,
-      "dislikes": 1,
-      "photos": [
-        {
-          "type": "photo",
-          "url": "https://avatars.mds.yandex.net/get-altay/14337779/2a000001964847dbbdbd94da7d865b3405be/M"
-        },
-        {
-          "type": "photo",
-          "url": "https://avatars.mds.yandex.net/get-altay/14703533/2a00000196484800dd10a0c59f7c70a69122/M"
-        },
-        {
-          "type": "photo",
-          "url": "https://avatars.mds.yandex.net/get-altay/15018138/2a000001964847e94c9bea1302a317450e09/M"
-        },
-        {
-          "type": "photo",
-          "url": "https://avatars.mds.yandex.net/get-altay/15152716/2a0000019648484004fb10f88ff3e2d65772/M"
-        },
-        {
-          "type": "photo",
-          "url": "https://avatars.mds.yandex.net/get-altay/16542720/2a00000196484821b58bf005cd020af1ead5/M"
-        }
-      ],
-      "videos": [],
-      "businessResponse": {
-        "text": "Спасибо большое за тёплые слова! \nОчень ценно, что вы смогли почувствовать атмосферу уединения и свободы — именно ради этого и существует студия автопортрета. Рады, что время прошло так душевно и комфортно. Приезжайте ещё, будем рады видеть вас снова! ❤️",
-        "date": "2025-04-22T07:53:37.424Z"
-      }
-    },
-    {
       "id": "cpO4uRCpWZtndRVkfnMxqD43uQQQC3zP",
       "author": "ala k.",
       "authorPublicId": "dz9n7n2hfg0nc1nnbqnb1h4ncw",
@@ -3411,6 +3406,49 @@
       "businessResponse": {
         "text": "Дарья, благодарим вас за тёплый отзыв! ❤️\n\nНам очень приятно, что вы оценили условия студии и работу нашего администратора. Передадим ей вашу благодарность — она будет рада, что смогла помочь и подсказать 😊\n\nРады, что фотографии получились отличными. Ждём вас снова в студии автопортрета Этника за новыми красивыми кадрами! 📸✨\n\nС творческим теплом,\nкоманда студии автопортрета Этника",
         "date": "2026-08-14T07:51:40.368Z"
+      }
+    },
+    {
+      "id": "RpThScLB5MlQ6yniUSgoxDv-pHpyWw",
+      "author": "Ульяна Александровна",
+      "authorPublicId": "y8d3h3m0ympdhx36dknjvf16c0",
+      "authorLevel": "Знаток города 5 уровня",
+      "avatar": "https://avatars.mds.yandex.net/get-yapic/20289515/pPQ9wc2A1ZAIhTLdcLAE5LJ0a2A-1/islands-68",
+      "rating": 5,
+      "text": "Отличная студия! Провели с молодым человеком прекрасно время, наедине, без посторонних людей, фотографа и тд \nНаш внутренний мир остался между нами и это огромный плюс таких студий) \nКогда можно никого не стесняться и болтать о чем угодно 🥹❤️ спасибо!)",
+      "date": "2025-04-17T13:26:03.769Z",
+      "createdDate": "",
+      "edited": false,
+      "source": "yandex",
+      "url": "https://yandex.ru/maps/org/studiya_avtoportreta_etnika/136853819595/reviews/?reviews%5BpublicId%5D=y8d3h3m0ympdhx36dknjvf16c0&utm_source=review",
+      "likes": 1,
+      "dislikes": 1,
+      "photos": [
+        {
+          "type": "photo",
+          "url": "https://avatars.mds.yandex.net/get-altay/14337779/2a000001964847dbbdbd94da7d865b3405be/M"
+        },
+        {
+          "type": "photo",
+          "url": "https://avatars.mds.yandex.net/get-altay/14703533/2a00000196484800dd10a0c59f7c70a69122/M"
+        },
+        {
+          "type": "photo",
+          "url": "https://avatars.mds.yandex.net/get-altay/15018138/2a000001964847e94c9bea1302a317450e09/M"
+        },
+        {
+          "type": "photo",
+          "url": "https://avatars.mds.yandex.net/get-altay/15152716/2a0000019648484004fb10f88ff3e2d65772/M"
+        },
+        {
+          "type": "photo",
+          "url": "https://avatars.mds.yandex.net/get-altay/16542720/2a00000196484821b58bf005cd020af1ead5/M"
+        }
+      ],
+      "videos": [],
+      "businessResponse": {
+        "text": "Спасибо большое за тёплые слова! \nОчень ценно, что вы смогли почувствовать атмосферу уединения и свободы — именно ради этого и существует студия автопортрета. Рады, что время прошло так душевно и комфортно. Приезжайте ещё, будем рады видеть вас снова! ❤️",
+        "date": "2025-04-22T07:53:37.424Z"
       }
     },
     {
@@ -3679,25 +3717,6 @@
       }
     },
     {
-      "id": "wQu2qUtkFvWmmmm4xG2BYruTQvH5of",
-      "author": "Светлана Бабушкина школа  с. Цингалы",
-      "authorPublicId": "xgykxyjcad7qgcw11ept656pcg",
-      "authorLevel": "Знаток города 3 уровня",
-      "avatar": "",
-      "rating": 5,
-      "text": "\nВпечатления  от фотосессии  остались исключительно  позитивные🔥\nУсловия, реквизит, атмосфера✨💥 располагающие и благоприятные🌸\nФотографии мне тоже очень понравились,  рада была запечатлеть свой праздник  с вами❤️!",
-      "date": "2026-11-25T11:37:04.144Z",
-      "createdDate": "",
-      "edited": false,
-      "source": "yandex",
-      "url": "https://yandex.ru/maps/org/studiya_avtoportreta_etnika/136853819595/reviews/?reviews%5BpublicId%5D=xgykxyjcad7qgcw11ept656pcg&utm_source=review",
-      "likes": 0,
-      "dislikes": 0,
-      "photos": [],
-      "videos": [],
-      "businessResponse": null
-    },
-    {
       "id": "kMYqi_qFGJwWqcCAh8dOhAJz30COMoK",
       "author": "Полина Лемешко",
       "authorPublicId": "ggmz63ue1vagtc8fw1gqje956g",
@@ -3825,6 +3844,25 @@
         "text": "Анна, благодарим за такие тёплые слова и эмоции! 🥹❤️\n\nМы бесконечно рады, что смогли подарить вам приятные воспоминания и что вы оценили атмосферу нашей студии.\n\nОсобенно ценно для нас, что вы думаете о повторном визите — будем ждать с нетерпением! Возможно, в следующий раз попробуем новую концепцию или сезонную съёмку?\n\nВаше доверие и такие отзывы вдохновляют нас создавать ещё больше волшебства для каждого гостя!\n\nС теплом,\nкоманда Etnika Studio",
         "date": "2025-11-25T09:02:13.714Z"
       }
+    },
+    {
+      "id": "Vk-p0lJ6HRjrkSWAWYSWjl1LKHlArP",
+      "author": "София С.",
+      "authorPublicId": "cr02a0rhx9ywf6d6bme011j5v0",
+      "authorLevel": "Знаток города 3 уровня",
+      "avatar": "https://avatars.mds.yandex.net/get-yapic/60687/QNlaYDmRooX0qLxXduFsS7wvW4-1/islands-68",
+      "rating": 5,
+      "text": "Комфортная и атмосферна студия с музыкой. приходите сюда не пожалеете, фотки получились супер!",
+      "date": "2026-11-27T15:02:18.341Z",
+      "createdDate": "",
+      "edited": false,
+      "source": "yandex",
+      "url": "https://yandex.ru/maps/org/studiya_avtoportreta_etnika/136853819595/reviews/?reviews%5BpublicId%5D=cr02a0rhx9ywf6d6bme011j5v0&utm_source=review",
+      "likes": 0,
+      "dislikes": 0,
+      "photos": [],
+      "videos": [],
+      "businessResponse": null
     },
     {
       "id": "sk4aTXh6G4ZwlYe4nEk7HjQK5wpTW3qpV",
@@ -4125,6 +4163,25 @@
       }
     },
     {
+      "id": "sOmUveH6RHiyG1z2Z6qI_81yC4R_F-N7U",
+      "author": "Ульяна Т.",
+      "authorPublicId": "zpp59291nfgzz8zuh6agq38qwc",
+      "authorLevel": "Знаток города 3 уровня",
+      "avatar": "https://avatars.mds.yandex.net/get-yapic/31804/0r-9/islands-68",
+      "rating": 5,
+      "text": "Все прекрасно, хорошо провели время с подругой, сделали много красивых фотографий, очень удобное оборудование и то, что фоткаемся самостоятельно ",
+      "date": "2026-11-27T15:01:53.952Z",
+      "createdDate": "",
+      "edited": false,
+      "source": "yandex",
+      "url": "https://yandex.ru/maps/org/studiya_avtoportreta_etnika/136853819595/reviews/?reviews%5BpublicId%5D=zpp59291nfgzz8zuh6agq38qwc&utm_source=review",
+      "likes": 0,
+      "dislikes": 0,
+      "photos": [],
+      "videos": [],
+      "businessResponse": null
+    },
+    {
       "id": "QXqcKYL6DMndbSnMEJT665pSxFP7Q8Jx",
       "author": "Карина Рыскулова",
       "authorPublicId": "bv7zydzkpeyj6p30xx6y5p8zf8",
@@ -4323,25 +4380,6 @@
         "text": "Елена, спасибо вам огромное за такой тёплый отзыв и за то, что уже дважды приходили к нам в студию автопортрета ETNIKA STUDIO.\nОчень приятно, что вам нравятся получающиеся фотографии и формат, где можно полностью раскрепоститься и получать чудесные кадры. Администраторам обязательно передадим ваши слова — им важно знать, что забота и оперативная отправка фото в этот же день делают ваш опыт таким комфортным.\nС нетерпением ждём вас снова за новыми образами и ещё одной вдохновляющей фотосессией!",
         "date": "2025-12-22T10:01:40.961Z"
       }
-    },
-    {
-      "id": "Vk-p0lJ6HRjrkSWAWYSWjl1LKHlArP",
-      "author": "София С.",
-      "authorPublicId": "cr02a0rhx9ywf6d6bme011j5v0",
-      "authorLevel": "Знаток города 3 уровня",
-      "avatar": "https://avatars.mds.yandex.net/get-yapic/60687/QNlaYDmRooX0qLxXduFsS7wvW4-1/islands-68",
-      "rating": 5,
-      "text": "Комфортная и атмосферна студия с музыкой. приходите сюда не пожалеете, фотки получились супер!",
-      "date": "2026-11-27T15:02:18.341Z",
-      "createdDate": "",
-      "edited": false,
-      "source": "yandex",
-      "url": "https://yandex.ru/maps/org/studiya_avtoportreta_etnika/136853819595/reviews/?reviews%5BpublicId%5D=cr02a0rhx9ywf6d6bme011j5v0&utm_source=review",
-      "likes": 0,
-      "dislikes": 0,
-      "photos": [],
-      "videos": [],
-      "businessResponse": null
     },
     {
       "id": "kOwgx5hzl7G-DePdlcGiBH5RGU2xQIE",
@@ -4970,6 +5008,28 @@
       }
     },
     {
+      "id": "fezQfQgIG8lbBYqfyc1kYnE8Zmo0bK",
+      "author": "Василёк",
+      "authorPublicId": "6qazxvz9ta84408darhnzrrc7c",
+      "authorLevel": "Знаток города 3 уровня",
+      "avatar": "https://avatars.mds.yandex.net/get-yapic/69015/0l-4/islands-68",
+      "rating": 5,
+      "text": "Хороший подход к клиентам, все супер, дали 10 минут бесплатно, будем приходить ",
+      "date": "2026-09-08T17:00:30.116Z",
+      "createdDate": "",
+      "edited": false,
+      "source": "yandex",
+      "url": "https://yandex.ru/maps/org/studiya_avtoportreta_etnika/136853819595/reviews/?reviews%5BpublicId%5D=6qazxvz9ta84408darhnzrrc7c&utm_source=review",
+      "likes": 0,
+      "dislikes": 0,
+      "photos": [],
+      "videos": [],
+      "businessResponse": {
+        "text": "Василёк, благодарим вас за отзыв! ❤️\n\nНам очень приятно, что вы оценили наш подход к клиентам. И, конечно, мы всегда рады сделать процесс съёмки ещё комфортнее — небольшие бонусы вроде дополнительных бесплатных минут помогают завершить кадры без спешки 😊\n\nБудем ждать вас снова в студии автопортрета Этника за новыми красивыми кадрами и отличным настроением! 📸✨\n\nС творческим теплом,\nкоманда студии автопортрета Этника",
+        "date": "2026-09-09T08:09:29.198Z"
+      }
+    },
+    {
       "id": "J8BEEUMGCosfmGsU8AF19spBkxP4_C85",
       "author": "Виктория П.",
       "authorPublicId": "4j5v56rrnae3q2qr86k6t8h0y4",
@@ -5058,28 +5118,6 @@
       }
     },
     {
-      "id": "fezQfQgIG8lbBYqfyc1kYnE8Zmo0bK",
-      "author": "Василёк",
-      "authorPublicId": "6qazxvz9ta84408darhnzrrc7c",
-      "authorLevel": "Знаток города 3 уровня",
-      "avatar": "https://avatars.mds.yandex.net/get-yapic/69015/0l-4/islands-68",
-      "rating": 5,
-      "text": "Хороший подход к клиентам, все супер, дали 10 минут бесплатно, будем приходить ",
-      "date": "2026-09-08T17:00:30.116Z",
-      "createdDate": "",
-      "edited": false,
-      "source": "yandex",
-      "url": "https://yandex.ru/maps/org/studiya_avtoportreta_etnika/136853819595/reviews/?reviews%5BpublicId%5D=6qazxvz9ta84408darhnzrrc7c&utm_source=review",
-      "likes": 0,
-      "dislikes": 0,
-      "photos": [],
-      "videos": [],
-      "businessResponse": {
-        "text": "Василёк, благодарим вас за отзыв! ❤️\n\nНам очень приятно, что вы оценили наш подход к клиентам. И, конечно, мы всегда рады сделать процесс съёмки ещё комфортнее — небольшие бонусы вроде дополнительных бесплатных минут помогают завершить кадры без спешки 😊\n\nБудем ждать вас снова в студии автопортрета Этника за новыми красивыми кадрами и отличным настроением! 📸✨\n\nС творческим теплом,\nкоманда студии автопортрета Этника",
-        "date": "2026-09-09T08:09:29.198Z"
-      }
-    },
-    {
       "id": "yzaj_N_pyq697AYdappnG6pPnFYGv41y",
       "author": "Ксюша Смирнова",
       "authorPublicId": "",
@@ -5127,25 +5165,6 @@
         "text": "Как здорово, что вы собрались всей семьёй и провели время вместе в нашей студии — это же самое ценное! Мы очень рады, что вам удалось нафоткаться от души и получить массу удовольствия от процесса. Именно для таких тёплых совместных моментов мы и создаём наше пространство.\n\nСпасибо за рекомендацию! Будем с нетерпением ждать вас снова в студии автопортрета Этника — за новыми красивыми кадрами и отличным настроением! 📸✨\n\nС творческим теплом,\nкоманда студии автопортрета Этника",
         "date": "2026-10-23T11:29:23.384Z"
       }
-    },
-    {
-      "id": "sOmUveH6RHiyG1z2Z6qI_81yC4R_F-N7U",
-      "author": "Ульяна Т.",
-      "authorPublicId": "zpp59291nfgzz8zuh6agq38qwc",
-      "authorLevel": "Знаток города 3 уровня",
-      "avatar": "https://avatars.mds.yandex.net/get-yapic/31804/0r-9/islands-68",
-      "rating": 5,
-      "text": "Все прекрасно, хорошо провели время с подругой, сделали много красивых фотографий, очень удобное оборудование и то, что фоткаемся самостоятельно ",
-      "date": "2026-11-27T15:01:53.952Z",
-      "createdDate": "",
-      "edited": false,
-      "source": "yandex",
-      "url": "https://yandex.ru/maps/org/studiya_avtoportreta_etnika/136853819595/reviews/?reviews%5BpublicId%5D=zpp59291nfgzz8zuh6agq38qwc&utm_source=review",
-      "likes": 0,
-      "dislikes": 0,
-      "photos": [],
-      "videos": [],
-      "businessResponse": null
     },
     {
       "id": "uTkj5c73dE_WJzVGECU3bVJq9zNVN-J",
@@ -5454,25 +5473,6 @@
         "text": "Софья, спасибо большое за отзыв!\n\nНам очень приятно, что вы с друзьями отлично провели время в нашей студии автопортрета — именно для таких душевных съёмок мы всё и создаём. Рады, что фото понравились, и персонал оставил тёплое впечатление. Приходите ещё — будет ещё круче!",
         "date": "2025-05-11T17:04:28.794Z"
       }
-    },
-    {
-      "id": "qklbgNi0V2n2LVZA7h7kNkHQZ3b6xS",
-      "author": "Сухарева М.",
-      "authorPublicId": "g1pe7r54pm3tnz1qjy6hv5dvzc",
-      "authorLevel": "Знаток города 4 уровня",
-      "avatar": "https://avatars.mds.yandex.net/get-yapic/43978/0y-9/islands-68",
-      "rating": 5,
-      "text": "Отличная удобная студия автопортрета! Время прошло незаметно, все детали учтены, есть реквизит, хороший свет и камера, есть несколько фонов. Спасибо! ",
-      "date": "2026-11-28T16:20:31.075Z",
-      "createdDate": "",
-      "edited": false,
-      "source": "yandex",
-      "url": "https://yandex.ru/maps/org/studiya_avtoportreta_etnika/136853819595/reviews/?reviews%5BpublicId%5D=g1pe7r54pm3tnz1qjy6hv5dvzc&utm_source=review",
-      "likes": 0,
-      "dislikes": 0,
-      "photos": [],
-      "videos": [],
-      "businessResponse": null
     },
     {
       "id": "LbsJjCg56AFHQ69FhJ1e9zPuvjIGi3NfS",
